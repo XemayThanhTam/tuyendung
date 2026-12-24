@@ -56,6 +56,7 @@ textarea.o{min-height:78px;resize:vertical}
 .hang>label{flex:1 1 180px;font-weight:600;display:flex;flex-direction:column;gap:6px}
 dl{margin:0;display:grid;grid-template-columns:minmax(96px,130px) minmax(0,1fr);gap:8px 14px}
 dt{color:var(--mo)}dd{margin:0;white-space:pre-wrap}
+.ct h4{margin:22px 0 10px;font-size:16px;color:var(--do);break-after:avoid}
 .hoi{margin:0 0 16px}
 .hoi p{margin:0;color:var(--mo);font-size:15px}
 .hoi div{white-space:pre-wrap;font-weight:500;font-size:17px}

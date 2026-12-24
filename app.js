@@ -1,9 +1,10 @@
 (() => {
   'use strict';
   const KHOA = 'tt_tuyendung_phien';
-  const CHUNG = ['Bạn hay giúp người khác việc gì?', 'Lỡ làm sai, bạn thường làm gì?', 'Bạn đang muốn học thêm điều gì?', 'Lỡ trễ hẹn, bạn thường làm gì?', 'Bạn biết ơn ai nhất? Vì sao?'];
   const CHU = ['Nhân', 'Lễ', 'Trí', 'Tín', 'Nghĩa, Hiếu'];
-  const CAU = {"Bán hàng": ["Bạn kể sơ về công việc gần đây nhất của mình nhé.", "Bạn từng bán hàng chưa? Nếu có thì bán gì, nếu chưa thì vì sao bạn muốn thử?", "Bạn thấy mình quay video, nói chuyện trước ống kính thế nào?", "Bạn mong muốn thu nhập mỗi tháng khoảng bao nhiêu?", "Sau này bạn muốn công việc của mình phát triển ra sao?"], "Kỹ thuật": ["Bạn kể sơ về công việc gần đây nhất của mình nhé.", "Bạn từng sửa hay dọn xe chưa? Nếu chưa thì vì sao bạn muốn học nghề này?", "Hiện tại bạn làm được những việc gì về xe?", "Bạn mong muốn thu nhập mỗi tháng khoảng bao nhiêu?", "Bạn thích giỏi mảng nào nhất: máy, điện, dàn áo hay sơn? Vì sao?"], "Truyền thông": ["Bạn kể sơ về công việc gần đây nhất của mình nhé.", "Bạn bắt đầu quay dựng từ khi nào, thường làm video về gì?", "Trong các việc viết kịch bản, quay, dựng, diễn, bạn làm tốt nhất việc nào?", "Bạn mong muốn mức lương mỗi tháng khoảng bao nhiêu?", "Sau này bạn muốn theo hướng nào trong nghề truyền thông?"]};
+  const CAU = {"Bán hàng": ["Bạn kể sơ về công việc gần đây nhất của mình nhé.", "Bạn từng bán hàng chưa? Nếu có thì bán gì, nếu chưa thì vì sao bạn muốn thử?", "Bạn thấy mình quay video, nói chuyện trước ống kính thế nào?", "Bạn mong muốn thu nhập mỗi tháng khoảng bao nhiêu?", "Sau này bạn muốn công việc của mình phát triển ra sao?", "Bạn hay giúp người khác việc gì?", "Lỡ làm sai, bạn thường làm gì?", "Bạn đang muốn học thêm điều gì?", "Lỡ trễ hẹn, bạn thường làm gì?", "Bạn biết ơn ai nhất? Vì sao?", "Gặp khách lần đầu, bạn bắt chuyện thế nào?", "Khách chưa biết nên mua gì, bạn hỏi khách những gì?", "Khách chê giá cao, bạn trả lời sao?", "Khách nói \"để suy nghĩ thêm\", bạn làm gì?", "Khách nhắn hỏi giá rồi im, bạn làm gì?", "Khách hỏi món hàng có nhược điểm gì không, bạn nói sao?", "Khách đang bực mình, bạn làm gì?", "Bạn tìm khách mới bằng cách nào?", "Bán xong rồi, bạn giữ liên lạc với khách thế nào?", "Gần hết tháng mà chưa đủ chỉ tiêu, bạn làm gì?"], "Kỹ thuật": ["Bạn kể sơ về công việc gần đây nhất của mình nhé.", "Bạn từng sửa hay dọn xe chưa? Nếu chưa thì vì sao bạn muốn học nghề này?", "Hiện tại bạn làm được những việc gì về xe?", "Bạn mong muốn thu nhập mỗi tháng khoảng bao nhiêu?", "Bạn thích giỏi mảng nào nhất: máy, điện, dàn áo hay sơn? Vì sao?", "Bạn hay giúp người khác việc gì?", "Lỡ làm sai, bạn thường làm gì?", "Bạn đang muốn học thêm điều gì?", "Lỡ trễ hẹn, bạn thường làm gì?", "Bạn biết ơn ai nhất? Vì sao?", "Bạn quen làm dòng xe nào nhất?", "Dọn một chiếc xe, bạn làm gì trước?", "Gặp việc chưa biết làm, bạn làm sao?", "Gặp ốc bị tuôn răng, bạn làm sao?", "Xe đề không nổ, bạn kiểm tra gì trước?", "Khi nào cần thay nhớt, thay bố thắng?", "Đang làm mà thiếu đồ nghề, bạn làm sao?", "Lỡ làm trầy xe khách, bạn làm gì?", "Làm xong, bạn kiểm tra gì trước khi giao xe?", "Bạn dùng được những đồ nghề nào?"], "Truyền thông": ["Bạn kể sơ về công việc gần đây nhất của mình nhé.", "Bạn bắt đầu quay dựng từ khi nào, thường làm video về gì?", "Trong các việc viết kịch bản, quay, dựng, diễn, bạn làm tốt nhất việc nào?", "Bạn mong muốn mức lương mỗi tháng khoảng bao nhiêu?", "Sau này bạn muốn theo hướng nào trong nghề truyền thông?", "Bạn hay giúp người khác việc gì?", "Lỡ làm sai, bạn thường làm gì?", "Bạn đang muốn học thêm điều gì?", "Lỡ trễ hẹn, bạn thường làm gì?", "Bạn biết ơn ai nhất? Vì sao?", "Bạn đang quay bằng máy gì?", "Bạn dựng clip bằng phần mềm nào?", "Bạn dùng AI vào việc gì?", "Làm xong một clip 1 phút, bạn mất bao lâu?", "Clip nhiều người xem nhất của bạn được bao nhiêu lượt?", "Quay giới thiệu một món hàng, bạn quay những cảnh nào?", "Mở đầu clip, bạn làm gì để người ta xem tiếp?", "Bạn thấy sao nếu phải diễn clip hài?", "Clip ít người xem, bạn làm gì?", "Khách bình luận chê, bạn trả lời sao?"]};
+  const soCau = (h) => h.soCau || h.traLoi.length; // hồ sơ cũ chỉ có 10 câu
+  const NHOM = (h) => [['Về con người', 5, 10], ['Về công việc', 0, 5], ['Về kỹ năng ' + h.viTri.toLowerCase(), 10, 20]].filter((n) => n[1] < soCau(h));
   const DONG = ['Nhận việc', 'Không phù hợp'], CHUA_GOI = ['Mới', 'Đã tiếp nhận'];
   const S = { phien: doc(), d: null, tab: 'cho', viTri: '', tt: '', tim: '', mo: '', nhap: {}, tb: false };
   const cvNho = new Map();
@@ -84,7 +85,7 @@
       el('span', { className: 'dong' }, el('b', {}, h.ten), el('span', { className: mauTT(h.tt) }, h.tt)),
       el('span', { className: 'dong nho' }, el('span', {}, h.viTri), el('span', {}, 'Nộp ' + ngay(h.luc))),
       el('span', { className: 'dong nho' },
-        el('span', {}, [h.cv ? 'Có CV' : 'Không có CV', h.traLoi.some(Boolean) ? 'trả lời ' + h.traLoi.filter(Boolean).length + '/10 câu' : 'chưa trả lời'].join(', ')),
+        el('span', {}, [h.cv ? 'Có CV' : 'Không có CV', h.traLoi.some(Boolean) ? 'trả lời ' + h.traLoi.filter(Boolean).length + '/' + soCau(h) + ' câu' : 'chưa trả lời'].join(', ')),
         treHan(h) ? el('span', { className: 'tre' }, 'Quá hạn gọi') : h.phuTrach ? el('span', {}, h.phuTrach) : null)))
       : [el('p', { className: 'cho' }, S.tab === 'cho' ? 'Không có hồ sơ nào đang chờ.' : 'Không có hồ sơ phù hợp.')]));
   }
@@ -130,7 +131,7 @@
     });
   }
   function veChiTiet(h) {
-    const toi = S.d.toi.ten, laToi = h.phuTrach === toi, cau = [...(CAU[h.viTri] || []), ...CHUNG];
+    const toi = S.d.toi.ten, laToi = h.phuTrach === toi, cau = CAU[h.viTri] || [];
     const dt = (k, v, cls) => v ? [el('dt', {}, k), el('dd', cls ? { className: cls } : {}, v)] : [];
     const oHen = el('input', { className: 'o', type: 'datetime-local', value: gioMay(h.hen) });
     const nhanHen = el('label', { hidden: h.tt !== 'Hẹn gặp' }, 'Ngày giờ hẹn', oHen);
@@ -158,8 +159,9 @@
         el('dl', {}, dt('Mã hồ sơ', h.ma), dt('Nộp lúc', ngay(h.luc)), dt('Việc từng làm', h.viec || 'Không ghi'),
           links.length ? [el('dt', {}, 'Link video'), el('dd', {}, links)] : [], dt('Lịch hẹn', h.hen && ngay(h.hen)), dt('Ghi chú', h.ghiChu), dt('Lưu ý', h.luuY, 'tre'))),
       el('section', {}, el('h3', {}, 'Câu trả lời'),
-        h.traLoi.some(Boolean) ? cau.map((c, i) => el('div', { className: 'hoi' }, el('p', {}, (i + 1) + '. ' + c + (i > 4 ? ' (' + CHU[i - 5] + ')' : '')),
-          h.traLoi[i] ? el('div', {}, h.traLoi[i]) : el('div', { className: 'trong' }, 'Bỏ trống')))
+        h.traLoi.some(Boolean) ? NHOM(h).map(([ten, tu, den], n) => [el('h4', {}, ten), cau.slice(tu, den).map((c, k) => { const i = tu + k; return el('div', { className: 'hoi' },
+          el('p', {}, ([0, 5, 10][n] + k + 1) + '. ' + c + (i > 4 && i < 10 ? ' (' + CHU[i - 5] + ')' : '')),
+          h.traLoi[i] ? el('div', {}, h.traLoi[i]) : el('div', { className: 'trong' }, 'Bỏ trống')); })]).flat(2)
           : el('p', { className: 'nho' }, 'Ứng viên chưa trả lời câu hỏi. Bạn có thể hỏi khi gọi điện.')),
       el('section', { id: 'phan-cv' }, el('h3', {}, 'CV'), el('div', { id: 'cv' }, el('p', { className: 'nho' }, h.cv ? 'Đang mở CV…' : 'Ứng viên không gửi CV.'))),
       el('section', {}, el('h3', {}, 'Lịch sử'),
