@@ -25,6 +25,54 @@ a{color:#a81017}a:hover{color:#7d0a10}
 input,textarea,button{font:inherit}
 [hidden]{display:none!important}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #1b66d6;outline-offset:3px}
+.kh{max-width:1080px;margin:0 auto;padding:0 20px;box-sizing:border-box}
+.hep{max-width:760px}
+body{font:400 16px/1.55 'Be Vietnam Pro',system-ui,sans-serif;color:#1b1a1a}
+h1,h2{font-family:'Barlow Condensed',sans-serif;font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.04}
+h2{font-size:clamp(32px,4vw,42px);line-height:1.1}
+h4{margin:0 0 8px;font-size:16px}
+.dau,.mo-dau{background:#bd1219;color:#fff}
+.dau .kh{display:flex;justify-content:space-between;align-items:center;min-height:56px}
+.dau b{font:700 24px/1 'Barlow Condensed',sans-serif}
+.dau a{color:#fff;font-weight:600;text-decoration:none;padding:12px 0}
+.mo-dau{margin-top:-1px}
+.mo-dau .kh{display:grid;grid-template-columns:1fr;gap:8px;padding-top:20px}
+.mo-dau p{margin:14px 0 20px;font-size:17px;max-width:36ch}
+.mo-dau svg{display:block;width:min(74%,300px);height:auto;margin:0 auto}
+.nut{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;padding:0 26px;text-decoration:none}
+.nut.vang{background:#ffd21a;color:#1b1a1a}
+.nut.do,.nut.do:hover{color:#fff;width:100%}
+#vi-tri{padding-top:40px}#quyen-loi{padding-top:40px;padding-bottom:44px}
+#vi-tri>p{margin:6px 0 18px;color:#57555a}
+details{border:1.5px solid #cfcdd2;border-radius:8px;margin-top:12px}
+details[open]{border-color:#1b1a1a}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 16px;cursor:pointer;list-style:none;border-radius:8px}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:3px solid #1b66d6;outline-offset:2px}
+.vt summary span{display:flex;flex-wrap:wrap;flex:1;align-items:baseline;justify-content:space-between;gap:0 16px}
+.vt summary b{font:700 27px/1.25 'Barlow Condensed',sans-serif}
+.vt summary strong{font:700 23px/1.25 'Barlow Condensed',sans-serif;color:#bd1219}
+.them summary{font-weight:600}
+summary i{flex:none;width:9px;height:9px;margin:-5px 4px 0 0;border:solid #57555a;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+details[open]>summary i{transform:rotate(225deg);margin-top:5px}
+.trong{padding:0 16px 18px}
+.trong p{margin:0 0 10px;color:#57555a}
+.trong ul,.trong ol{margin:0 0 18px;padding-left:20px}
+.trong li{margin:0 0 5px}
+.trong dl{margin:0 0 16px}
+.trong dl div,.ql div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid #e2e0e4}
+.trong dd{margin:0;font-weight:700;text-align:right}
+.cot{display:grid;gap:0 32px}
+.ql{margin:12px 0 20px}
+.ql div{justify-content:flex-start;padding:10px 0}
+.ql dt{flex:0 0 84px;font-weight:600}.ql dd{margin:0}
+#ung-tuyen{background:#ffd21a;padding:40px 0 44px}
+#ung-tuyen .hep>p{margin:6px 0 18px}
+.hop{background:#fff;border-radius:10px;padding:clamp(18px,3vw,32px)}
+footer{background:#1b1a1a;color:#fff;padding:22px 0;font-size:15px}
+footer a{color:#fff;font-weight:600;white-space:nowrap}
+@media(min-width:760px){.cot{grid-template-columns:1fr 1fr}.mo-dau .kh{grid-template-columns:1.1fr 1fr;align-items:center;padding-top:28px}.mo-dau svg{width:100%;align-self:end}}
 .chon{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px;box-sizing:border-box;border:2px solid #b9b7bc;border-radius:6px;cursor:pointer;font-weight:500}
 .chon:has(input:checked){border-color:#bd1219}
 .chon input{width:18px;height:18px;margin:0;accent-color:#bd1219}
@@ -41,46 +89,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 #loi2{color:#a81017;font-weight:600}
 .nut{min-height:52px;border:0;border-radius:6px;background:#bd1219;color:#fff;font-weight:700;font-size:17px;cursor:pointer}
 .phu{min-height:44px;border:0;background:none;color:#57555a;text-decoration:underline;cursor:pointer}
-.gt{background:#bd1219;color:#fff}
-.gt>div{max-width:1160px;margin:0 auto;padding:64px 24px;box-sizing:border-box}
-.gt .hai{display:flex;flex-wrap:wrap;gap:32px 64px}
-.gt .hai>div{flex:1 1 300px;min-width:0}
-.gt h2{margin:0 0 8px;font:700 24px/1.2 'Barlow Condensed',sans-serif;color:#ffd21a}
-.gt .hai p{margin:0;font:600 clamp(28px,3.2vw,38px)/1.18 'Barlow Condensed',sans-serif;text-wrap:balance}
-.gt h3{margin:44px 0 14px;font:700 24px/1.2 'Barlow Condensed',sans-serif;color:#ffd21a}
-.gt ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
-.gt li{border:1.5px solid #fff;border-radius:6px;padding:9px 16px;font-weight:600}
 .nut:disabled,#nut-gui:disabled{opacity:.65;cursor:wait}
-@media(max-width:480px){.chon{flex:1 1 100%}}
+@media(max-width:480px){#form .chon{flex:1 1 0;justify-content:center;padding:0 4px;font-size:14px;white-space:nowrap;position:relative}#form .chon input{position:absolute;opacity:0}#form .chon:has(input:checked){background:#bd1219;color:#fff}#form .chon:has(input:focus-visible){outline:3px solid #1b66d6;outline-offset:2px}#form fieldset>div{gap:6px!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 16px; line-height: 1.6; color: #1b1a1a; background: #ffffff; overflow-x: clip">
-
-<header style="background: #bd1219; color: #ffffff">
-<div style="max-width: 1160px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; justify-content: space-between">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1">Xe máy Thành Tâm</div>
-<nav aria-label="Mục chính" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-weight: 500">
-<a href="#vi-tri" style="color: #ffffff; text-decoration: none; padding: 10px 0">Vị trí</a>
-<a href="#quyen-loi" style="color: #ffffff; text-decoration: none; padding: 10px 0">Quyền lợi</a>
-<a href="#ung-tuyen" style="color: #ffffff; text-decoration: none; padding: 10px 0">Ứng tuyển</a>
-</nav>
-</div>
-</header>
-
-<section style="background: #bd1219; color: #ffffff; margin-top: -1px">
-<div style="max-width: 1160px; margin: 0 auto; padding: 32px 24px 0; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center">
-<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-bottom: 48px">
-<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(46px, 6.4vw, 80px); line-height: 1.04; text-wrap: balance">Mê xe máy? Về làm cùng Thành Tâm</h1>
-<p style="margin: 0; font-size: 18px; max-width: 46ch">Chúng tôi mua bán xe máy cũ, xe mới, xe ký gửi và làm dịch vụ sơn, tân trang, sửa chữa tại Cái Răng, Cần Thơ. Đang tuyển bán hàng, kỹ thuật và truyền thông.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
-<a href="#ung-tuyen" style="background: #ffd21a; color: #1b1a1a; font-weight: 700; text-decoration: none; padding: 14px 26px; border-radius: 6px">Gửi hồ sơ</a>
-<a href="#vi-tri" style="color: #ffffff; font-weight: 600; padding: 14px 6px; text-underline-offset: 5px">Xem 3 vị trí</a>
-</div>
-</div>
-<div style="flex: 1 1 440px; min-width: 0; align-self: flex-end">
-<svg viewBox="0 0 640 410" role="img" aria-label="Hình vẽ một chiếc xe tay ga màu trắng" style="display: block; width: 100%; height: auto">
+<header class="dau"><div class="kh"><b>Xe máy Thành Tâm</b><a href="tel:0946006122">0946.006.122</a></div></header>
+<section class="mo-dau"><div class="kh">
+<div><h1>Mê xe máy? Về làm cùng Thành Tâm</h1>
+<p>Tuyển bán hàng, kỹ thuật và truyền thông tại Cái Răng, Cần Thơ.</p>
+<a class="nut vang" href="#ung-tuyen">Gửi hồ sơ</a></div>
+<svg viewBox="0 0 640 410" role="img" aria-label="Hình vẽ một chiếc xe tay ga màu trắng">
 <circle cx="330" cy="215" r="190" fill="#a30d14"></circle>
 <ellipse cx="322" cy="381" rx="272" ry="13" fill="#7d090e"></ellipse>
 <g fill="none">
@@ -105,125 +125,79 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <path d="M436 102 L424 56" stroke="#1b1a1a" stroke-width="5" fill="none"></path>
 <ellipse cx="418" cy="46" rx="22" ry="15" fill="#1b1a1a"></ellipse>
 </svg>
-</div>
-</div>
-</section>
+</div></section>
 
-<section id="vi-tri" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 72px">
-<h2 style="margin: 0 0 8px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(36px, 4.4vw, 52px); line-height: 1.08">Ba vị trí đang tuyển</h2>
-<p style="margin: 0 0 32px; max-width: 62ch">Chọn đúng việc mình muốn làm, bấm ứng tuyển là form bên dưới tự điền sẵn vị trí.</p>
-
-<article style="display: flex; flex-wrap: wrap; gap: 28px 48px; padding: 32px 0; border-top: 2px solid #1b1a1a">
-<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.1; padding: 10px 20px; border: 3px solid #1b1a1a; border-radius: 8px">Bán hàng</h3>
-<div>
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 46px; line-height: 1.1; color: #bd1219">10–20 triệu/tháng</div>
-<div>Tổng thu nhập, tùy năng lực</div>
-</div>
-<dl style="margin: 0; width: 100%; max-width: 380px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding: 9px 0; border-bottom: 1px solid #cfcdd2"><dt>Lương cứng thử việc</dt><dd style="margin: 0; font-weight: 700">4 triệu</dd></div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding: 9px 0; border-bottom: 1px solid #cfcdd2"><dt>Lương cứng chính thức</dt><dd style="margin: 0; font-weight: 700">6 triệu</dd></div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding: 9px 0; border-bottom: 1px solid #cfcdd2"><dt>Hoa hồng tùy xe</dt><dd style="margin: 0; font-weight: 700">100.000đ – 1 triệu</dd></div>
-</dl>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
-<li>Thưởng vượt KPI (chỉ tiêu công việc)</li>
-<li>Trợ cấp xây dựng kênh truyền thông cá nhân</li>
-</ul>
-<div>Số lượng: không giới hạn</div>
-<a href="#ung-tuyen" data-job="sale" style="background: #bd1219; color: #ffffff; font-weight: 600; text-decoration: none; padding: 12px 22px; border-radius: 6px">Ứng tuyển bán hàng</a>
-</div>
-<div style="flex: 2 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 30px; align-items: flex-start">
-<div style="display: flex; flex-wrap: wrap; gap: 28px 40px; width: 100%">
-<div style="flex: 1 1 260px; min-width: 0">
-<h4 style="margin: 0 0 10px; font-size: 18px; font-weight: 700">Công việc</h4>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<main>
+<section id="vi-tri" class="kh hep">
+<h2>Ba vị trí đang tuyển</h2>
+<p>Số lượng không giới hạn. Bấm vào từng vị trí để xem chi tiết.</p>
+<details class="vt" name="vi-tri">
+<summary><span><b>Bán hàng</b><strong>10–20 triệu/tháng</strong></span><i aria-hidden="true"></i></summary>
+<div class="trong">
+<p>Tổng thu nhập, tùy năng lực.</p>
+<dl>
+<div><dt>Lương cứng thử việc</dt><dd>4 triệu</dd></div>
+<div><dt>Lương cứng chính thức</dt><dd>6 triệu</dd></div>
+<div><dt>Hoa hồng tùy xe</dt><dd>100.000đ – 1 triệu</dd></div>
+</dl><ul><li>Thưởng vượt KPI (chỉ tiêu công việc)</li><li>Trợ cấp xây dựng kênh truyền thông cá nhân</li></ul>
+<div class="cot"><div><h4>Công việc</h4><ul>
 <li>Tư vấn, chăm sóc khách hàng online</li>
 <li>Mời khách đến cửa hàng xem xe</li>
 <li>Tư vấn khách tại cửa hàng</li>
 <li>Chăm sóc khách sau khi bán xe</li>
 <li>Tìm khách hàng tiềm năng qua kênh truyền thông cá nhân</li>
 <li>Nắm kiến thức trả góp của các ngân hàng để tư vấn khách mua góp</li>
-</ul>
-</div>
-<div style="flex: 1 1 260px; min-width: 0">
-<h4 style="margin: 0 0 10px; font-size: 18px; font-weight: 700">Yêu cầu</h4>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+</ul></div>
+<div><h4>Yêu cầu</h4><ul>
 <li>Nam hoặc nữ, 20–30 tuổi</li>
 <li>Có kinh nghiệm bán hàng từ 1 năm. Chưa từng bán xe vẫn được nhận và đào tạo</li>
 <li>Ăn nói lưu loát, hoạt bát</li>
 <li>Tự tin trước ống kính, có khả năng làm kênh truyền thông</li>
 <li>Biết tin học văn phòng cơ bản, rành công nghệ là lợi thế</li>
 <li>Có mục tiêu kiếm tiền rõ ràng, siêng năng, chịu khó</li>
-</ul>
+</ul></div></div>
+<a class="nut do" href="#ung-tuyen" data-job="sale">Ứng tuyển bán hàng</a>
 </div>
-</div>
-</div>
-</article>
-
-<article style="display: flex; flex-wrap: wrap; gap: 28px 48px; padding: 32px 0; border-top: 2px solid #1b1a1a">
-<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.1; padding: 10px 20px; border: 3px solid #1b1a1a; border-radius: 8px">Kỹ thuật</h3>
-<div>
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 46px; line-height: 1.1; color: #bd1219">5–10 triệu/tháng</div>
-<div>Thu nhập của thợ, theo tay nghề</div>
-</div>
-<dl style="margin: 0; width: 100%; max-width: 380px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding: 9px 0; border-bottom: 1px solid #cfcdd2"><dt>Học việc (phụ cấp)</dt><dd style="margin: 0; font-weight: 700">3 triệu</dd></div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding: 9px 0; border-bottom: 1px solid #cfcdd2"><dt>Thợ phụ, chưa lành nghề</dt><dd style="margin: 0; font-weight: 700">5–7 triệu</dd></div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding: 9px 0; border-bottom: 1px solid #cfcdd2"><dt>Thợ chính, lành nghề</dt><dd style="margin: 0; font-weight: 700">8–10 triệu</dd></div>
+</details>
+<details class="vt" name="vi-tri">
+<summary><span><b>Kỹ thuật</b><strong>5–10 triệu/tháng</strong></span><i aria-hidden="true"></i></summary>
+<div class="trong">
+<p>Thu nhập của thợ, theo tay nghề.</p>
+<dl>
+<div><dt>Học việc (phụ cấp)</dt><dd>3 triệu</dd></div>
+<div><dt>Thợ phụ, chưa lành nghề</dt><dd>5–7 triệu</dd></div>
+<div><dt>Thợ chính, lành nghề</dt><dd>8–10 triệu</dd></div>
 </dl>
-<div>Số lượng: không giới hạn</div>
-<a href="#ung-tuyen" data-job="tech" style="background: #bd1219; color: #ffffff; font-weight: 600; text-decoration: none; padding: 12px 22px; border-radius: 6px">Ứng tuyển kỹ thuật</a>
-</div>
-<div style="flex: 2 1 460px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px 40px; align-content: flex-start">
-<div style="flex: 1 1 260px; min-width: 0">
-<h4 style="margin: 0 0 10px; font-size: 18px; font-weight: 700">Công việc</h4>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<div class="cot"><div><h4>Công việc</h4><ul>
 <li>Dọn xe, tân trang xe bán của cửa hàng và xe khách gửi làm</li>
 <li>Tháo lắp dàn áo, sơn khung sườn, rửa xe, thay thế phụ tùng</li>
 <li>Thực hiện theo quy trình của doanh nghiệp</li>
 <li>Cùng đội nhóm vệ sinh, giữ nơi làm việc sạch đẹp</li>
-</ul>
-</div>
-<div style="flex: 1 1 260px; min-width: 0">
-<h4 style="margin: 0 0 10px; font-size: 18px; font-weight: 700">Yêu cầu</h4>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+</ul></div>
+<div><h4>Yêu cầu</h4><ul>
 <li>Nam, từ 18 đến 30 tuổi</li>
 <li>Đam mê nghề kỹ thuật sửa chữa xe máy</li>
 <li>Siêng năng, chịu khó, ham học hỏi</li>
 <li>Có ý chí phấn đấu, cầu tiến</li>
 <li>Có tính cẩn thận</li>
-</ul>
+</ul></div></div>
+<a class="nut do" href="#ung-tuyen" data-job="tech">Ứng tuyển kỹ thuật</a>
 </div>
-</div>
-</article>
+</details>
+<details class="vt" name="vi-tri">
+<summary><span><b>Truyền thông</b><strong>6–8 triệu/tháng</strong></span><i aria-hidden="true"></i></summary>
+<div class="trong">
+<p>Lương tùy năng lực, có thể cao hơn nếu có khả năng lập kế hoạch, định hướng kênh truyền thông.</p>
 
-<article style="display: flex; flex-wrap: wrap; gap: 28px 48px; padding: 32px 0; border-top: 2px solid #1b1a1a; border-bottom: 2px solid #1b1a1a">
-<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.1; padding: 10px 20px; border: 3px solid #1b1a1a; border-radius: 8px">Truyền thông</h3>
-<div>
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 46px; line-height: 1.1; color: #bd1219">6–8 triệu/tháng</div>
-<div>Lương, tùy năng lực</div>
-</div>
-<p style="margin: 0; max-width: 380px">Có thể cao hơn nếu có khả năng lập kế hoạch, định hướng kênh truyền thông.</p>
-<div>Số lượng: không giới hạn</div>
-<a href="#ung-tuyen" data-job="media" style="background: #bd1219; color: #ffffff; font-weight: 600; text-decoration: none; padding: 12px 22px; border-radius: 6px">Ứng tuyển truyền thông</a>
-</div>
-<div style="flex: 2 1 460px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px 40px; align-content: flex-start">
-<div style="flex: 1 1 260px; min-width: 0">
-<h4 style="margin: 0 0 10px; font-size: 18px; font-weight: 700">Công việc</h4>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<div class="cot"><div><h4>Công việc</h4><ul>
 <li>Phối hợp với phòng truyền thông quay clip xe mới về</li>
 <li>Quay clip tương tác, phỏng vấn khách hàng</li>
 <li>Dựng clip</li>
 <li>Bắt trend (xu hướng), quay dựng và diễn các clip hài</li>
 <li>Quản trị và đăng bài trên các kênh truyền thông của công ty</li>
 <li>Có thể làm thêm kênh truyền thông cá nhân để đẩy mạnh thương hiệu công ty và tăng thu nhập</li>
-</ul>
-</div>
-<div style="flex: 1 1 260px; min-width: 0">
-<h4 style="margin: 0 0 10px; font-size: 18px; font-weight: 700">Yêu cầu</h4>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+</ul></div>
+<div><h4>Yêu cầu</h4><ul>
 <li>Nam, từ 20 đến 30 tuổi</li>
 <li>Có kinh nghiệm quay dựng</li>
 <li>Có điện thoại và laptop để làm việc, có máy quay phim càng tốt</li>
@@ -231,71 +205,47 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <li>Ăn nói lưu loát, hoạt bát</li>
 <li>Biết sử dụng AI (trí tuệ nhân tạo), rành AI là lợi thế</li>
 <li>Có đam mê xe càng tốt</li>
-</ul>
+</ul></div></div>
+<a class="nut do" href="#ung-tuyen" data-job="media">Ứng tuyển truyền thông</a>
 </div>
-</div>
-</article>
+</details>
 </section>
 
-<section id="gia-tri" class="gt">
-<div>
-<div class="hai"><div><h2>Sứ mệnh</h2><p>Kiến tạo một môi trường mua bán xe máy cũ chuyên nghiệp, uy tín và tận tâm.</p></div>
-<div><h2>Tầm nhìn</h2><p>Trở thành doanh nghiệp mua bán xe máy cũ chuyên nghiệp nhất Việt Nam.</p></div></div>
-<h3>Giá trị cốt lõi</h3>
-<ul><li>Kiến tạo giá trị</li><li>Văn hóa Kaizen (cải tiến liên tục)</li><li>Chia sẻ, thấu hiểu, đoàn kết</li><li>Mua bán chân thành, phục vụ tận tâm</li><li>Phụng sự</li></ul>
-</div>
-</section>
-
-<section id="quyen-loi" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 80px">
-<h2 style="margin: 0 0 8px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(34px, 4vw, 46px); line-height: 1.08">Đi làm ở Thành Tâm</h2>
-<p style="margin: 0 0 28px">Áp dụng chung cho cả 3 vị trí.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 32px 48px">
-<div style="flex: 1 1 300px; min-width: 0">
-<dl style="margin: 0; display: grid; grid-template-columns: minmax(72px, 84px) minmax(0, 1fr); gap: 12px 16px">
-<dt style="font-weight: 700">Giờ làm</dt><dd style="margin: 0">8:00–11:45 và 13:00–17:00</dd>
-<dt style="font-weight: 700">Lương</dt><dd style="margin: 0">Trả vào ngày 5 hằng tháng. Chấm công và xem phiếu lương ngay trên điện thoại.</dd>
-<dt style="font-weight: 700">Nơi làm</dt><dd style="margin: 0">Số 82 Trần Chiên hoặc số 012 khu vực Thạnh Huề, phường Cái Răng, Cần Thơ</dd>
+<section id="quyen-loi" class="kh hep">
+<h2>Đi làm ở Thành Tâm</h2>
+<dl class="ql">
+<div><dt>Giờ làm</dt><dd>8:00–11:45 và 13:00–17:00</dd></div>
+<div><dt>Nghỉ</dt><dd>2 ngày mỗi tháng, có lương</dd></div>
+<div><dt>Cơm trưa</dt><dd>Công ty bao</dd></div>
+<div><dt>Trả lương</dt><dd>Ngày 5 hằng tháng</dd></div>
+<div><dt>Nơi làm</dt><dd>Số 82 Trần Chiên hoặc số 012 khu vực Thạnh Huề, phường Cái Răng, Cần Thơ</dd></div>
 </dl>
-</div>
-<div style="flex: 1 1 260px; min-width: 0">
-<h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 700">Chính sách</h3>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<details class="them"><summary><span>Chính sách, quyền hạn và trách nhiệm</span><i aria-hidden="true"></i></summary><div class="trong">
+<h4>Chính sách</h4><ul>
 <li>Nghỉ 2 ngày mỗi tháng có lương</li>
 <li>Bao cơm trưa, nghỉ trưa 1 tiếng (chưa tính 15 phút ăn cơm)</li>
 <li>Có thiết bị làm việc, văn phòng máy lạnh</li>
 <li>Môi trường năng động, chuyên nghiệp</li>
 <li>Được đào tạo nhiều kiến thức</li>
-</ul>
-</div>
-<div style="flex: 1 1 260px; min-width: 0">
-<h3 style="margin: 0 0 10px; font-size: 18px; font-weight: 700">Quyền hạn</h3>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<li>Chấm công và xem phiếu lương ngay trên điện thoại</li></ul>
+<h4>Quyền hạn</h4><ul>
 <li>Được duyệt nghỉ phép khi có đơn phù hợp, có việc đột xuất hoặc ốm đau</li>
 <li>Được đề xuất ý kiến để cải tiến quy trình và tăng doanh thu</li>
 </ul>
-<h3 style="margin: 22px 0 10px; font-size: 18px; font-weight: 700">Trách nhiệm</h3>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<h4>Trách nhiệm</h4><ul>
 <li>Hoàn thành công việc được giao</li>
 <li>Tuân thủ quy trình làm việc</li>
 </ul>
-</div>
-</div>
-<h2 style="margin: 56px 0 20px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(34px, 4vw, 46px); line-height: 1.08">Sau khi gửi hồ sơ</h2>
-<ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px">
-<li><strong>Thành Tâm gọi lại</strong> trong 2 ngày nếu hồ sơ phù hợp.</li>
-<li><strong>Gặp trực tiếp tại cửa hàng</strong>, trao đổi công việc và mức lương.</li>
-<li><strong>Thử việc</strong> tối đa 3 tháng.</li>
-</ol>
+</div></details>
+<details class="them"><summary><span>Sau khi gửi hồ sơ</span><i aria-hidden="true"></i></summary><div class="trong">
+<ol><li>Thành Tâm gọi lại trong 2 ngày nếu hồ sơ phù hợp.</li><li>Gặp trực tiếp tại cửa hàng, trao đổi công việc và mức lương.</li><li>Thử việc tối đa 3 tháng.</li></ol>
+</div></details>
 </section>
 
-<section id="ung-tuyen" style="background: #ffd21a">
-<div style="max-width: 1160px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-start">
-<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(40px, 5vw, 60px); line-height: 1.05">Gửi hồ sơ ứng tuyển</h2>
-<p style="margin: 0; max-width: 42ch">Điền vài dòng và đính kèm CV. Chưa có CV vẫn gửi được, chỉ cần ghi ngắn gọn việc mình từng làm. Gửi xong sẽ có thêm 20 câu hỏi ngắn.</p>
-<p style="margin: 0">Cần hỏi thêm, gọi<br><a href="tel:0946006122" style="color: #1b1a1a; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 34px; line-height: 1.3; text-decoration: none">0946.006.122</a></p>
-</div>
-<div style="flex: 1.6 1 440px; min-width: 0; background: #ffffff; border-radius: 10px; padding: clamp(20px, 3vw, 36px); box-sizing: border-box">
+<section id="ung-tuyen"><div class="kh hep">
+<h2>Gửi hồ sơ ứng tuyển</h2>
+<p>Chưa có CV vẫn gửi được. Gửi xong sẽ có thêm 20 câu hỏi ngắn.</p>
+<div class="hop">
 <form id="form" novalidate style="display: flex; flex-direction: column; gap: 20px">
 <fieldset style="border: 0; margin: 0; padding: 0; min-width: 0">
 <legend style="font-weight: 600; padding: 0; margin-bottom: 8px">Vị trí ứng tuyển</legend>
@@ -352,17 +302,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <button id="gui-khac" type="button" style="min-height: 48px; padding: 0 20px; border: 2px solid #1b1a1a; border-radius: 6px; background: #ffffff; color: #1b1a1a; font-weight: 600; cursor: pointer">Gửi hồ sơ khác</button>
 </div>
 </div>
-</div>
-</section>
+</div></section>
+</main>
+<footer><div class="kh">Xe máy Thành Tâm. Cần hỏi thêm, gọi <a href="tel:0946006122">0946.006.122</a></div></footer>
 
-<footer style="background: #1b1a1a; color: #ffffff">
-<div style="max-width: 1160px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; gap: 16px 56px">
-<div style="flex: 1 1 220px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">Xe máy Thành Tâm</div>
-<div style="flex: 1 1 260px">Thành Tâm 1<br>Số 82 Trần Chiên, phường Cái Răng, Cần Thơ</div>
-<div style="flex: 1 1 260px">Thành Tâm 3<br>Số 012 khu vực Thạnh Huề, phường Cái Răng, Cần Thơ</div>
-</div>
-</footer>
-</div>
 <script src="config.js"></script>
 <script>
 (() => {
@@ -485,6 +428,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   } catch (_) {}
   function lamMoi() { form.reset(); maGui = ''; hienLink(); baoLoi(''); $('xong').hidden = true; form.hidden = false; }
   $('gui-khac').addEventListener('click', () => { lamMoi(); $('ho-ten').focus(); });
+  // Mở vị trí này thì vị trí kia tự gập, giữ tiêu đề vừa bấm trong màn hình
+  const vt = [...document.querySelectorAll('.vt')];
+  vt.forEach((d) => d.addEventListener('toggle', () => {
+    if (!d.open) return;
+    vt.forEach((x) => { if (x !== d) x.open = false; });
+    if (d.getBoundingClientRect().top < 0) d.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }));
   hienLink();
 })();
 </script>
