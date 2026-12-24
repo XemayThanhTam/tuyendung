@@ -2,7 +2,7 @@
   "name": "Tuyển dụng Thành Tâm",
   "short_name": "Tuyển dụng",
   "description": "Xem và tiếp nhận hồ sơ ứng viên",
-  "id": "./", "start_url": "./", "scope": "./",
+  "id": "./quanly.html", "start_url": "./quanly.html", "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff", "theme_color": "#bd1219", "lang": "vi",
   "icons": [

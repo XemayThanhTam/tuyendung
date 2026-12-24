@@ -187,8 +187,8 @@
         const u = URL.createObjectURL(new Blob([c.b], { type: duoi === 'png' ? 'image/png' : 'image/jpeg' }));
         ra.append(el('img', { src: u, alt: 'CV của ' + h.ten, onload: () => URL.revokeObjectURL(u), onerror: (e) => e.target.replaceWith(el('p', { className: 'nho' }, 'Ảnh này không mở được, bạn tải về để xem.')) }));
       } else if (duoi === 'pdf') {
-        const pdfjs = await import('./lib/pdf.min.mjs');
-        pdfjs.GlobalWorkerOptions.workerSrc = new URL('lib/pdf.worker.min.mjs', location.href).href;
+        const pdfjs = await import('./pdf.min.mjs');
+        pdfjs.GlobalWorkerOptions.workerSrc = new URL('pdf.worker.min.mjs', location.href).href;
         const nv = pdfjs.getDocument({ data: c.b.slice(), isEvalSupported: false }), pdf = await nv.promise, so = Math.min(pdf.numPages, 12);
         const rong = Math.min(hop.clientWidth || 360, 900) * Math.min(window.devicePixelRatio || 1, 2);
         for (let i = 1; i <= so; i++) {
@@ -199,7 +199,7 @@
         if (pdf.numPages > so) ra.append(el('p', { className: 'nho' }, 'CV có ' + pdf.numPages + ' trang, tải về để xem hết.'));
         nv.destroy();
       } else if (duoi === 'docx') {
-        if (!window.mammoth) await new Promise((ok, loi) => document.head.append(el('script', { src: 'lib/mammoth.browser.min.js', onload: ok, onerror: loi })));
+        if (!window.mammoth) await new Promise((ok, loi) => document.head.append(el('script', { src: 'mammoth.browser.min.js', onload: ok, onerror: loi })));
         const t = await mammoth.extractRawText({ arrayBuffer: c.b.slice().buffer });
         ra.append(el('pre', {}, t.value.replace(/\n{3,}/g, '\n\n').trim() || 'File Word không có chữ.'), el('p', { className: 'nho' }, 'File Word chỉ hiện phần chữ. Tải về để xem đúng trình bày và hình.'));
       } else ra.append(el('p', { className: 'nho' }, 'File .doc đời cũ không xem được trong app, bạn tải về để mở.'));
